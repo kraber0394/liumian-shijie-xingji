@@ -1,0 +1,32 @@
+# Limit line-ending rules to the new project and team documentation.
+/AGENTS.md text eol=lf
+/.gitattributes text eol=lf
+.github/**/*.md text eol=lf
+Docs/**/*.md text eol=lf
+Game/.gitignore text eol=lf
+Game/.editorconfig text eol=lf
+Game/ProjectSettings/PackageManager.policy -text
+Game/**/*.cs text eol=lf
+Game/**/*.asmdef text eol=lf
+Game/**/*.asmref text eol=lf
+Game/**/*.json text eol=lf
+Game/**/*.inputactions text eol=lf
+Game/**/*.meta text eol=lf
+Game/**/*.unity text eol=lf
+Game/**/*.prefab text eol=lf
+Game/**/*.asset text=auto eol=lf
+Game/**/*.mat text eol=lf
+Game/**/*.anim text eol=lf
+Game/**/*.controller text eol=lf
+Game/**/*.shader text eol=lf
+Game/**/*.hlsl text eol=lf
+Game/ProjectSettings/ProjectVersion.txt text eol=lf
+
+# Source art, models and uncompressed audio. Keep Unity YAML diffable.
+Game/**/*.[pP][sS][dD] filter=lfs diff=lfs merge=lfs -text
+Game/**/*.[pP][sS][bB] filter=lfs diff=lfs merge=lfs -text
+Game/**/*.blend filter=lfs diff=lfs merge=lfs -text
+Game/**/*.[fF][bB][xX] filter=lfs diff=lfs merge=lfs -text
+Game/**/*.glb filter=lfs diff=lfs merge=lfs -text
+Game/**/*.[wW][aA][vV] filter=lfs diff=lfs merge=lfs -text
+Game/**/*.exr filter=lfs diff=lfs merge=lfs -text
